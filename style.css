@@ -1,0 +1,387 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    font-family: "Story Script", sans-serif;
+}
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/MinecraftBackground.png");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-content: center;
+}
+nav img{
+    width:150px;
+}
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 10px;
+    position: relative;
+}
+.nav-links ul li a{
+    color: blanchedalmond;
+    text-decoration: none;
+    font-size: medium;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f1c3be;
+    display: block;
+    margin: auto;
+    transition: 0.4s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+.text-box{
+    width: 90%;
+    color: bisque;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.text-box h1{
+    font-size: xx-large
+}
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: x-large;
+    color:bisque;
+}
+.main-btn{
+    display: ruby;
+    text-decoration: none;
+    color:bisque;
+    border: 1px solid bisque;
+    padding: 12px 34px;
+    font-size: large;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+.main-btn:hover{
+    border: 1px solid #d5b6e8;
+    background: #d5b6e8;
+    transition: 1s;
+}
+
+@media(max-width: 700px){
+    .text-box h1{
+        font-size:xlarge;
+    }
+}
+/*---- Simple Introduction ----*/
+
+.Introduction{
+    width: 75%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    color: #7c664c;
+}
+h1{
+    font-size: 36px;
+    font-weight: 600;
+}
+p{
+    color:cadetblue;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+}
+
+.row{
+    color: #7c664c;
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.Basic-info{
+    flex-basis: 30%;
+    background: #f0e7e6;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.4s;
+}
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+.Basic-info:hover{
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+@media(max-width: 700px){
+    .row{
+        flex-direction: column;
+    }
+}
+/*---- Footer ----*/
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    color: #7c664c;
+}
+.footer h4{
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-weight:600;
+}
+
+/*--- Interests Page ----*/
+.sub-header{
+    height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/cherry.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color:bisque;
+}
+.sub-header h1{
+    margin-top: 100px;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+}
+
+.gallery{
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+}
+.gallery img{
+    max-width: 100%;
+    height: auto;
+}
+
+.gallery p{
+    margin-top: 10px;
+}
+@media (max-width: 768px){
+    .container{
+        flex-direction: column;
+    }
+}
+
+.sub2-header{
+    height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/Forest.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color:bisque;
+}
+.sub2-header h1{
+    margin-top: 100px;
+}
+
+.Photo{
+    color: #7c664c;
+    margin-top: 6%;
+    text-align: center;
+}
+.photogallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.photogallery-img {
+    flex: content;
+    max-width: fit-content;
+    background: #c48d8d;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+}
+
+.photogallery-img img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.photogallery-img img:hover{
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+@media (max-width: 480px){
+    .photogallery-img{
+        flex: 0 0 100%;
+        width: 100%;
+        flex-direction: column;
+    }
+}
+.sub3-header {
+    height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/swamp.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color:bisque;
+}
+.sub3-header h1{
+    margin-top: 100px;
+}
+.TheResume{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    color: #7c664c;
+}
+.resume-img{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.resume{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.resume img{
+    width: 100%;
+    height: 100%;
+    object-fit:inherit;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.extra{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    color: #7c664c;
+}
+.divider{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+}
+.Contactmesum{
+    color: #7c664c;
+    margin-top: 5%;
+    text-align: center;
+}
+.contact-center{
+    max-width: 500px;
+    background: #e0e0ed;
+    margin: 60px auto;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.contact-center h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #7c664c;
+}
+
+.contact-center label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color:#7c664c;
+}
+.contact-center input,
+.contact-center textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom: 16px;
+    border: 1.5px solid #d9a3a3;
+    border-radius: 6px;
+    font-size:15px;
+    transition: border-color 0.4s ease;
+}
+.contact-center input:focus,
+.contact-center textarea:focus {
+    border-color:#c48d8d;
+    outline:none;
+}
+.contact-center button{
+    width:100%;
+    padding: 16px;
+    background: #ead6d6;
+    color: #7c664c;
+    border:none;
+    border-radius: 10px;
+    font-size:18px;
+    cursor:pointer;
+    transition: background 0.3s ease;
+}
+.contact-center button:hover{
+    background: #d4a6a6;
+}
+.notice{
+    text-align: center;
+    margin-bottom: 25px;
+}
+.sub-header4{
+    height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/river.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color:bisque;
+}
+.sub-header4 h1{
+    margin-top: 100px;
+}
+.sub-header5{
+    height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("Images for Website/lake.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color:bisque;
+}
+.sub-header5 h1{
+    margin-top: 100px;
+}
+
+.biography h2 {
+    text-align: center;
+    color: #427d7f;
+}
+
+.biography p {
+    text-align: center;
+    color: cadetblue;
+}
